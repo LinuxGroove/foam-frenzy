@@ -61,6 +61,10 @@ Run the script check and the tests before every commit. Headless runs reimport a
 
 Prefer a local game server to `play.linuxgroove.com`, since test runs create real accounts and rooms. online-addon.md describes running one in LXD or Docker and the two-instance tests for joining by code and quick match; `tools/net_check.tscn` plays a whole match between two copies. Device logs live in `~/snap/foam-frenzy/common/.local/share/foam-frenzy/logs/godot.log`.
 
+## License
+
+GPL-3.0-or-later, switched from MIT on 2026-11-30 before any release. Files carry no per-file header; `LICENSE` covers them. Vendored and third-party code and assets keep their own licenses and notices. Keep `LICENSE`, `CREDITS.md`, the About page and the snap's `license:` in step.
+
 ## Releases
 
 Pushing to `main` builds the snap and publishes it to the `edge` channel; a GitHub release publishes to `candidate`. The **Windows and macOS** workflow (`desktop.yml`) exports both from Linux with the `Windows Desktop` and `macOS` presets (a single `.exe`, and a universal, ad-hoc signed `.app`): pushes to `main` keep the zips as artifacts for 5 days, and releases get them attached. They aren't signed by Microsoft or Apple, and the release notes tell players how to open them. CI injects the server key from the `GAME_SERVER_KEY` secret, so never commit the real key.

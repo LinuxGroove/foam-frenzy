@@ -2,6 +2,10 @@
 
 Made by Drew, Kaden, and Ken VanDine, the LinuxGroove team.
 
+## License
+
+The game's own code is free software under the GNU General Public License, version 3 or later (see `LICENSE`). Everything below keeps its own license, listed here and beside the files. Commits made before 2026-11-30 were published under the MIT license, and copies of them stay under it.
+
 ## Art, audio and fonts
 
 All by [Kenney](https://kenney.nl), released under CC0 (public domain). Each

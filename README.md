@@ -116,4 +116,4 @@ is published.
 | `tests/`, `tools/` | Test runner, script checker, screenshot and simulation tools |
 | `snap/` | Snap packaging |
 
-Code is MIT (see `LICENSE`); assets and other credits in [CREDITS.md](CREDITS.md).
+Code is free software under the GNU General Public License, version 3 or later (see `LICENSE`); assets and other credits in [CREDITS.md](CREDITS.md). Commits made before 2026-11-30 were published under the MIT license, and copies of them stay under it.
